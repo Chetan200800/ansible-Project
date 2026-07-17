@@ -1,0 +1,7 @@
+---
+- name: Install and configure httpd using Role
+  hosts: webservers
+  become: yes
+  roles:
+    - webserver
+
